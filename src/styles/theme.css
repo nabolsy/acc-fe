@@ -1,0 +1,46 @@
+/*
+ * Single source of truth for theme colors.
+ * Tailwind reads these via rgb(var(--...)) references in tailwind.config.js.
+ * Flip dark/light by toggling the `dark` class on <html>.
+ */
+
+:root,
+:root.light {
+  --bg-primary: 255 255 255;
+  --bg-secondary: 248 250 252;
+  --bg-sidebar: 30 41 59;
+  --bg-card: 255 255 255;
+
+  --text-primary: 15 23 42;
+  --text-secondary: 100 116 139;
+  --text-inverse: 248 250 252;
+
+  --border: 226 232 240;
+  --border-strong: 203 213 225;
+
+  --accent-primary: 59 130 246;
+  --accent-success: 16 185 129;
+  --accent-warning: 245 158 11;
+  --accent-danger: 239 68 68;
+  --accent-info: 99 102 241;
+}
+
+:root.dark {
+  --bg-primary: 15 23 42;
+  --bg-secondary: 30 41 59;
+  --bg-sidebar: 11 17 32;
+  --bg-card: 30 41 59;
+
+  --text-primary: 241 245 249;
+  --text-secondary: 148 163 184;
+  --text-inverse: 15 23 42;
+
+  --border: 51 65 85;
+  --border-strong: 71 85 105;
+
+  --accent-primary: 96 165 250;
+  --accent-success: 52 211 153;
+  --accent-warning: 251 191 36;
+  --accent-danger: 248 113 113;
+  --accent-info: 129 140 248;
+}

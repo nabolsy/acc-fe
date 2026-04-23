@@ -1,0 +1,23 @@
+@import './styles/theme.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: light dark;
+  }
+
+  html[dir='rtl'] body {
+    font-family: theme('fontFamily.arabic');
+  }
+
+  html[dir='ltr'] body {
+    font-family: theme('fontFamily.sans');
+  }
+
+  body {
+    @apply bg-bg-primary text-text-primary antialiased;
+  }
+}
